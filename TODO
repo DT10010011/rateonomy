@@ -7,7 +7,7 @@ field size is currently considered twice once in the field score then for averag
 4. DONE - changing weights in the workflow and the code to equal weight
 5. DONE - look into an farmer-facing exportable PDF
 6. DONE - fix the fail over issue
-7. finish poster
+7. DONE-finish poster
     - regulatory bullets
     - reg output screenshot (CA)
     - need more in results
